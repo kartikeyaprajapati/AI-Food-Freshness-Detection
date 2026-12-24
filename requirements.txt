@@ -7,3 +7,4 @@ joblib
 torch
 scikit-learn
 Pillow
+torchvision
