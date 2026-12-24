@@ -1,0 +1,2 @@
+capture_timestamp,sample_id,image_path,temperature_c,humidity_percent,pressure_hpa,gas_resistance_kohm,sensor_timestamp
+2026-12-07T18:32:33.273,JAM_LIVE_20261207_183231,C:\Users\mahakaal\OneDrive\Desktop\food_freshness_project\readings\images\JAM_LIVE_20261207_183231\JAM_LIVE_20261207_183231_20261207_183233.jpg,26.58,55.02,952.3,193.57,2026-12-07T18:32:32.006
