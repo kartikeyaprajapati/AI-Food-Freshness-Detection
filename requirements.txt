@@ -1,0 +1,9 @@
+streamlit
+opencv-python-headless
+pyserial
+numpy
+pandas
+joblib
+torch
+scikit-learn
+Pillow
