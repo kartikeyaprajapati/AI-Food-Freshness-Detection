@@ -6,16 +6,116 @@ from streamlit_engine import FoodFreshEngine
 
 st.set_page_config(page_title="FoodFresh AI", page_icon="🥗", layout="wide")
 st.markdown("""
+
 <style>
-.stApp{background:#0b1220;color:#f8fafc}
-[data-testid="stSidebar"]{background:#111c2e}
-.block-container{padding-top:2rem}
-.hero{padding:1.5rem;border-radius:18px;background:linear-gradient(120deg,#142b2b,#17243a);border:1px solid #29445a}
-.hero h1{color:#4ade80;margin:0}.hero p{color:#b6c6d8}
-.card{background:#17243a;border:1px solid #26364f;padding:1rem;border-radius:14px;min-height:95px}
-.val{font-size:1.5rem;font-weight:750;color:#4ade80}
-div.stButton>button{background:#16a34a;color:white;border:0;border-radius:10px;min-height:2.7rem;font-weight:700}
+/* Main background and default text */
+.stApp {
+    background: #0b1220;
+    color: #f8fafc;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: #0b1220;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    padding-top: 2rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #111c2e;
+}
+
+[data-testid="stSidebar"] * {
+    color: #f8fafc !important;
+}
+
+/* All headings and normal text */
+h1, h2, h3, h4, h5, h6,
+p, label, li,
+.stMarkdown,
+.stMarkdown p,
+.stCaption,
+[data-testid="stWidgetLabel"],
+[data-testid="stMarkdownContainer"] {
+    color: #f8fafc;
+}
+
+/* Hero section */
+.hero {
+    padding: 1.5rem;
+    border-radius: 18px;
+    background: linear-gradient(120deg,#142b2b,#17243a);
+    border: 1px solid #29445a;
+}
+
+.hero h1 {
+    color: #4ade80 !important;
+    margin: 0;
+}
+
+.hero p {
+    color: #b6c6d8 !important;
+}
+
+/* Cards */
+.card {
+    background: #17243a;
+    border: 1px solid #26364f;
+    padding: 1rem;
+    border-radius: 14px;
+    min-height: 95px;
+    color: #f8fafc !important;
+}
+
+.card .val {
+    font-size: 1.5rem;
+    font-weight: 750;
+    color: #4ade80 !important;
+}
+
+/* Radio buttons and select boxes */
+[data-testid="stRadio"] label,
+[data-testid="stSelectbox"] label {
+    color: #f8fafc !important;
+}
+
+[data-testid="stRadio"] p {
+    color: #f8fafc !important;
+}
+
+/* Inputs */
+input, textarea {
+    color: #f8fafc !important;
+}
+
+/* Buttons */
+div.stButton > button {
+    background: #16a34a;
+    color: white !important;
+    border: 0;
+    border-radius: 10px;
+    min-height: 2.7rem;
+    font-weight: 700;
+}
+
+div.stButton > button:hover {
+    background: #15803d;
+    color: white !important;
+}
+
+/* Tables */
+[data-testid="stTable"],
+[data-testid="stDataFrame"] {
+    color: #f8fafc;
+}
 </style>
+
 """, unsafe_allow_html=True)
 
 BASE = Path(__file__).resolve().parent.parent
