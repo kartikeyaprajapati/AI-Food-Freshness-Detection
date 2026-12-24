@@ -8,6 +8,20 @@ st.set_page_config(page_title="FoodFresh AI", page_icon="🥗", layout="wide")
 st.markdown("""
 
 <style>
+/* Fix text visibility inside Streamlit alert boxes */
+[data-testid="stAlert"] {
+    background-color: #e2e8f0 !important;
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] * {
+    color: #172033 !important;
+}
+
+/* Improve text visibility in About section */
+[data-testid="stMarkdownContainer"] p {
+    color: #e2e8f0;
+}
 /* Main background and default text */
 .stApp {
     background: #0b1220;
